@@ -39,7 +39,7 @@ For someone to send Nano they first need to recieve Nano. How to get Nano is bet
 
 ### To receive Nano
 
-<gif>
+![Receive Nano in Kaiak](https://github.com/Kaiak/kaiak-wallet/blob/master/media/flows/receive-nano.gif)
 
 1. Open and unlock the wallet (created in the previous section)
 2. Select the account in which you want to receive Nano
@@ -50,7 +50,7 @@ For someone to send Nano they first need to recieve Nano. How to get Nano is bet
 
 ### To send Nano
 
-<gif>
+![Send Nano in Kaiak](https://github.com/Kaiak/kaiak-wallet/blob/master/media/flows/send-nano.gif)
 
 1. Open and unlock the wallet (created in the previous section)
 2. Select the account from which you want to send Nano
