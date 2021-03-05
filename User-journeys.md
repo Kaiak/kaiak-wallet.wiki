@@ -15,7 +15,7 @@ For when the user wants to create their first wallet.
 
 <gif>
 
-1. Read general information about Kaiak and the license under which the software is build.
+1. Read general information about Kaiak and the license under which the software is built.
 2. Read information about the "Seed" and why this is important in order to keep funds safe.
 3. The seed is generated, user has to acknowledge that seed is backed up.
 4. The user has to set an alias for the first account in the wallet.
