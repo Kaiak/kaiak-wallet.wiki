@@ -11,6 +11,8 @@ When opening the app and no previous wallet exists on the device, the user has t
 
 ### Create new wallet
 
+For when the user wants to create their first wallet.
+
 <gif>
 
 1. Read general information about Kaiak and the license under which the software is build.
@@ -18,3 +20,17 @@ When opening the app and no previous wallet exists on the device, the user has t
 3. The seed is generated, user has to acknowledge that seed is backed up.
 4. The user has to set an alias for the first account in the wallet.
 5. Lastly the user has to set a PIN for the wallet. This is to secure the seed locally on the phone.
+
+### Import existing wallet
+
+For when the user wants to restore an existing wallet on a new phone.
+
+<gif>
+
+1. Read general information about Kaiak and the license under which the software is build.
+2. User is presented information on how to change keyboard to English (US) to be able to input the seed.
+3. User can now input the seed with their keyboard.
+4. The user has to set an alias for the first account in the wallet.
+5. Lastly the user has to set a PIN for the wallet. This is to secure the seed locally on 
+
+
