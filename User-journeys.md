@@ -5,6 +5,8 @@ There are currently 2 main user journeys in Kaiak:
 * Create or import wallet
 * Receiving and sending Nano
 
+«Videos» are recorded of the [KaiOS demo application](https://kaiak.cc/).
+
 ## Create or import wallet
 
 When opening the app and no previous wallet exists on the device, the user has to create a new wallet.
