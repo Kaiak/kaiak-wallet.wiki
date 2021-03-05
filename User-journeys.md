@@ -35,7 +35,7 @@ For when the user wants to restore an existing wallet on a new phone.
 
 ## Receiving or sending Nano
 
-For someone to send Nano they first need to recieve Nano. This is better described over at [Nano.org](https://nano.org/en/get-nano)
+For someone to send Nano they first need to recieve Nano. How to get Nano is better described over at [Nano.org](https://nano.org/en/get-nano)
 
 ### To receive Nano
 
