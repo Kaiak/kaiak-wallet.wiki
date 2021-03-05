@@ -33,7 +33,7 @@ For when the user wants to restore an existing wallet on a new phone.
 4. The user has to set an alias for the first account in the wallet.
 5. Lastly the user has to set a PIN for the wallet. This is to secure the seed locally on 
 
-## Receive or sending Nano
+## Receiving or sending Nano
 
 For someone to send Nano they first need to recieve Nano. This is better described over at [Nano.org](https://nano.org/en/get-nano)
 
@@ -41,9 +41,20 @@ For someone to send Nano they first need to recieve Nano. This is better describ
 
 <gif>
 
-1. Open and unlock the wallet (created in the previous step)
-2. Press the account in which you want to receive Nano
+1. Open and unlock the wallet (created in the previous section)
+2. Select the account in which you want to receive Nano
 3. Select "Receive"
 4. **_Show this QR code to someone who are to send you Nano_**
 5. Go back
 6. Select "Transactions" an see the updated balance in your account
+
+### To send Nano
+
+<gif>
+
+1. Open and unlock the wallet (created in the previous section)
+2. Select the account from which you want to send Nano
+3. Select "Send"
+4. Choose either "by QR" meaning you will scan the QR by camera, or by address meaning you will input the address manually
+5. Input amount, or press "max" to send everything
+6. Press "send" to send Nano
