@@ -13,7 +13,7 @@ When opening the app and no previous wallet exists on the device, the user has t
 
 For when the user wants to create their first wallet.
 
-<gif>
+![Create wallet in Kaiak](https://github.com/Kaiak/kaiak-wallet/blob/master/media/flows/create-wallet.gif)
 
 1. Read general information about Kaiak and the license under which the software is built.
 2. Read information about the "Seed" and why this is important in order to keep funds safe.
@@ -25,7 +25,7 @@ For when the user wants to create their first wallet.
 
 For when the user wants to restore an existing wallet on a new phone.
 
-<gif>
+![Import wallet in Kaiak](https://github.com/Kaiak/kaiak-wallet/blob/master/media/flows/import-wallet.gif)
 
 1. Read general information about Kaiak and the license under which the software is build.
 2. User is presented information on how to change keyboard to English (US) to be able to input the seed.
